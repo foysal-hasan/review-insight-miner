@@ -1,0 +1,17 @@
+{
+  "_note": "Illustrative word lists for consumer electronics reviews. Edit the aspects for your own product.",
+  "aspects": {
+    "battery": ["battery", "batteries", "charge", "charges", "charging", "charger", "runtime"],
+    "sound": ["sound", "sounds", "audio", "bass", "treble", "volume", "noise cancelling", "noise cancellation"],
+    "comfort": ["comfort", "comfortable", "uncomfortable", "fit", "fits", "ear tips", "hurt", "hurts"],
+    "connection": ["bluetooth", "connection", "connect", "connects", "pairing", "pair", "paired", "disconnects", "disconnected", "drops out"],
+    "app": ["app", "firmware", "update", "software"],
+    "build": ["build", "hinge", "case", "plastic", "material", "materials", "scratches", "scratched"],
+    "delivery": ["delivery", "delivered", "shipping", "arrived", "courier", "package", "packaging"],
+    "support": ["support", "customer service", "warranty", "helpdesk"],
+    "price": ["price", "value", "money", "expensive", "cheap", "worth", "overpriced"]
+  },
+  "positive": ["good", "great", "excellent", "amazing", "love", "loved", "perfect", "perfectly", "fantastic", "comfortable", "easy", "easily", "fast", "quick", "quickly", "clear", "rich", "solid", "reliable", "happy", "helpful", "friendly", "worth", "impressive", "impressed", "best", "nice", "superb", "instantly", "smooth", "early", "stable", "sturdy", "polite"],
+  "negative": ["bad", "poor", "terrible", "awful", "horrible", "worst", "hate", "broke", "broken", "breaks", "cracked", "uncomfortable", "hurt", "hurts", "slow", "late", "muffled", "tinny", "weak", "disappointing", "disappointed", "useless", "dies", "died", "dead", "drains", "drops", "disconnects", "crashes", "crashed", "fails", "failed", "overpriced", "expensive", "flimsy", "rude", "ignored", "annoying", "lost", "dented", "scratches", "barely", "worse", "loose", "problem", "problems", "buggy"],
+  "negators": ["not", "no", "never", "isn't", "wasn't", "doesn't", "didn't", "don't", "can't", "won't", "aren't", "without", "hardly"]
+}
