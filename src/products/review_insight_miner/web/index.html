@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review insight miner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="reviews.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Review insight miner</strong>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main class="desk">
+  <aside aria-label="Review sets">
+    <button id="new" type="button" class="main">Add reviews</button>
+    <ul id="sets" class="picks"></ul>
+    <button id="older" type="button" class="link" hidden>Show older</button>
+  </aside>
+  <section id="start" class="wide" hidden>
+    <h1>Read every review at once</h1>
+    <p>Add a CSV of reviews. You get what people praise and complain about, how it changes by month, and the exact words behind each number.</p>
+    <form id="upload" class="stack">
+      <label>Name <input name="name" maxlength="100" placeholder="Earbuds, spring"></label>
+      <label>Reviews CSV <input type="file" name="reviews" accept=".csv,text/csv" required><small>Needs the columns date and text. id and rating are optional. English only.</small></label>
+      <div class="row"><button class="main">Analyse</button><button type="button" id="sample">Use example reviews</button></div>
+    </form>
+  </section>
+  <section id="results" aria-label="Aspects" hidden>
+    <h1 id="headline"></h1>
+    <p id="scope" class="soft"></p>
+    <p id="notice" class="note" hidden></p>
+    <div id="body">
+      <div class="row"><button id="brief-button" type="button" class="main">Write findings with AI</button><button id="read-button" type="button">Re-read reviews with AI</button></div>
+      <section id="brief" aria-label="Findings" hidden></section>
+      <h2>What people talk about</h2>
+      <p class="legend"><span><i class="bad"></i>Complaint</span><span><i class="good"></i>Praise</span></p>
+      <div id="aspects"></div>
+      <button id="more-aspects" type="button" class="link" hidden>Show more</button>
+      <p id="uncovered" class="soft"></p>
+      <details id="rejected" hidden><summary></summary><ul></ul></details>
+    </div>
+    <div class="row"><button id="delete" type="button">Delete this set</button></div>
+  </section>
+  <section id="detail" tabindex="-1" aria-label="Aspect details" hidden></section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+</body>
+</html>
